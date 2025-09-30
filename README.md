@@ -1,2 +1,2 @@
 # rariya
-wellcome to Git &amp; Github class
+wellcome to Git &amp; Github.
